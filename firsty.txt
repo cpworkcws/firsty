@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的情绪小森林</title>
+    <style>
+        body { font-family: 'Comic Sans MS', 'Microsoft YaHei', sans-serif; background-color: #f0f9ff; }
+        .emotion-card { border-radius: 20px; padding: 20px; text-align: center; margin: 10px; transition: transform 0.3s; }
+        .anger { background-color: #ffcccb; } /* 红色代表愤怒 */
+        .calm { background-color: #d1f2eb; } /* 绿色代表平静 */
+        .btn-breathe { background: #5dade2; color: white; padding: 15px 30px; border-radius: 50px; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>你好，小朋友！你今天是什么颜色的？</h1>
+    </header>
+    
+    <section id="breathing-space">
+        <h3>跟我一起深呼吸</h3>
+        <div id="bubble" class="pulse-animation"></div>
+        <button class="btn-breathe">开始练习</button>
+    </section>
+
+    <section id="emotion-zones">
+        <div class="emotion-card anger">
+            <h2>火山爆发了？</h2>
+            <p>试试数到10，或者用力握紧拳头再松开。</p>
+        </div>
+    </section>
+</body>
+</html>
